@@ -1,0 +1,17 @@
+.h11{
+    color: aliceblue;
+    font-size: 120%;
+}
+.h12{
+    color: rgb(145, 168, 199);
+}
+@media screen and (max-width:500px) {
+  .h11 {
+    font-size: 80%;
+  }
+
+}
+.worship{
+font-size: 10px;
+font-style:oblique ;
+}
